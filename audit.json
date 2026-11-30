@@ -1,0 +1,47 @@
+{
+  "_source": "Real output of Coframe's free CRO scan at https://start.coframe.com/ (no login, no email), run 2026-11-30 on the author's own site. Nothing in this file is invented; see evidence/ for screenshots.",
+  "site": "https://abhaypadmanabhan.com/",
+  "scan_url": "https://start.coframe.com/?url=https://abhaypadmanabhan.com/&sid=6b0dde452120173b25002fa1",
+  "scanned_on": "2026-11-30",
+  "score": 19,
+  "score_max": 100,
+  "label": "Needs work",
+  "note": "Based on detected signals; traffic unavailable",
+  "subscores": [
+    {"name": "Marketing analytics", "score": 0, "max": 25, "label": "Poor"},
+    {"name": "A/B testing", "score": 0, "max": 25, "label": "Poor", "hint": "Start experimenting"},
+    {"name": "Personalized recommendations", "score": 0, "max": 25, "label": "Poor"},
+    {"name": "Hosting & CDN", "score": 19, "max": 25, "label": "Good"}
+  ],
+  "report_gate": "Full report is behind a reCAPTCHA checkbox (I'm not a robot) plus email. Not solved, not unlocked.",
+  "ideas_from_coframe": [
+    {"id": 1, "title": "Elevate the terminal CTA prompt into a visually distinct sticky bar"},
+    {"id": 2, "title": "Reorder case studies to lead with the most emotionally resonant metric"},
+    {"id": 3, "title": "Strengthen the terminal CTA from passive question to active invitation"},
+    {"id": 4, "title": "Make the headline specificity work harder by naming the outcome"},
+    {"id": 5, "title": "Interactive Terminal Command Palette (⌘K Modal)"},
+    {"id": 6, "title": "Upgrade the primary headline to include a credibility signal"},
+    {"id": 7, "title": "Case Study Preview Tooltip on Hover",
+     "coframe_proposal": "When a visitor hovers over any of the 6 case study rows, inject a small floating card that shows a 2-3 sentence teaser summary of that case study, so visitors can triage which to read without clicking away, reducing bounce from the work tab."},
+    {"id": 8, "title": "Add micro-labels explaining the metric columns on case study rows"},
+    {"id": 9, "title": "Metric Explainer Popover on Case Study Stats"}
+  ],
+  "_added_by_abhay": "Everything below is NOT from Coframe: the page facts come from reading the live site, the plan fields are my own.",
+  "page_facts": {
+    "hero": "Forward deployed + applied AI engineer in San Francisco. Founding engineer at Orgo (YC F26) since Aug 2026. I deploy AI agents into real customer workflows, end to end.",
+    "cta_today": "Terminal prompt line: 'try /work for my Orgo case studies' (hint: cmd+K)",
+    "case_study_rows": 6,
+    "booking": "cal.com quick chat"
+  },
+  "plan": {
+    "1": {"metric": "cal.com booking opened / visitors", "before": "CTA is a one-line terminal hint at the bottom of the window.", "after": "Pinned bar: 'Book a 15-min chat' with the cal.com link, visible on scroll.", "effort": "S", "impact": 3, "confidence": 3},
+    "2": {"metric": "case study opened / visitors", "before": "Rows 01-06 in current order; row 01 leads with 13 -> <3 min.", "after": "Row with the largest relative change first (92 -> 0, 1,784 -> 117 ms), others unchanged.", "effort": "S", "impact": 2, "confidence": 2},
+    "3": {"metric": "terminal command typed / visitors", "before": "'try /work for my Orgo case studies' (passive hint).", "after": "'Type /work to see how I got a customer from 13 to <3 min' with the command pre-filled on click.", "effort": "S", "impact": 3, "confidence": 3},
+    "4": {"metric": "scroll past hero + case study opened", "before": "'Forward deployed + applied AI engineer in San Francisco.'", "after": "Lead with the outcome: 'I put AI agents into customer workflows. 13 -> <3 min on the first one.'", "effort": "S", "impact": 3, "confidence": 2},
+    "5": {"metric": "palette opened / visitors, then page opened", "before": "cmd+K hint exists in the terminal footer.", "after": "Visible 'cmd+K' button in the menu bar that opens a searchable list of /work, /projects, /contact.", "effort": "M", "impact": 2, "confidence": 2},
+    "6": {"metric": "scroll past hero + cal.com click", "before": "Credibility (Orgo, YC F26) is in the second sentence.", "after": "Credibility chip next to the name: 'Orgo (YC F26) · 8,089 contributions in 6 months'.", "effort": "S", "impact": 2, "confidence": 3},
+    "7": {"metric": "case study opened / row hovers", "before": "Six rows, outcome number only.", "after": "Hover card with Coframe's 2-3 sentence teaser (I write the copy).", "effort": "M", "impact": 2, "confidence": 2},
+    "8": {"metric": "case study opened / visitors", "before": "Right-hand numbers (13 -> <3 min, 89.7, ~99%) have no unit label.", "after": "Each number gets a short unit label (copy to be written from each case study; not guessed here).", "effort": "S", "impact": 2, "confidence": 3},
+    "9": {"metric": "popover opened, then case study opened", "before": "No explanation of what each number measures.", "after": "Tap/hover popover that explains the metric and how it was measured.", "effort": "M", "impact": 1, "confidence": 2}
+  }
+}
